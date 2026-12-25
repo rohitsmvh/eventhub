@@ -1,0 +1,3 @@
+2026-12-25 10:13:35,841 [INFO] GET /api/events - 200 - 0.09s
+2026-12-25 10:40:24,890 [INFO] GET /api/events - 200 - 0.11s
+2026-12-25 10:40:48,565 [INFO] POST /api/events/new-event - 500 - 0.61s
